@@ -1,5 +1,6 @@
 Welcome to the ProgCraft wiki!
 
-## Project Documentation
-### [Design model](Design-model)
-### [Class Diagram](Class-Diagram)
+# Project Documentation
+**[Design model](Design-model)**
+
+**[Class Diagram](Class-Diagram)**
