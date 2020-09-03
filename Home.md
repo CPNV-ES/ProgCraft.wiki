@@ -1,5 +1,5 @@
 Welcome to the ProgCraft wiki!
 
 ## Project Documentation
-[Design model](./Design-model)
-[JSON examples](./JSON-examples)
+### [Design model](Design-model)
+### [Class Diagram](Class-Diagram)
