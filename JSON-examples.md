@@ -1,4 +1,4 @@
-When user create a new level with level editor application, a JSON is saved on maps dir.
+When the user create a new level with level editor application, a JSON is saved on maps dir.
 The file is loaded on the game application.
 ```jsonc
 // level Structure
