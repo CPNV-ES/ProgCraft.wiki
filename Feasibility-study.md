@@ -28,7 +28,7 @@ Language :
 
 Library :  
 - Gosu is a very light graphic library, with a similar logic to other libraries (for example : monogame and libgdx), so it's easy to use.  
-- the library also has a good community, a rather extensive forum and a discord, which allows to have a lot of solutions from other developers
+- the library also has a good community, a rather extensive forum and a discord, which allows to have a lot of solutions from other developers.
 
 
 ## Result
