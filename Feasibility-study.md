@@ -5,7 +5,7 @@
 Prototype screen :  
 ![Prototype screen](./documents/prototype.png)
 
-# Difficulties/risks
+## Difficulties/risks
 Input :    
 The library dosen't contain basic elements such as drop down lists, buttons and other.  
 So we need to create all manually and it may take time.
@@ -21,3 +21,6 @@ You have to be able to see the instructions executed graphically one by one and 
 
 Console message :  
 We need to search how get and formate the error message to display it.
+
+## Result
+In view of the elements mentioned above, the project is feasible in the allotted time despite the few unknowns.
