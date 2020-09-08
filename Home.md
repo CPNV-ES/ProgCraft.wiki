@@ -6,3 +6,5 @@ Welcome to the ProgCraft wiki!
 **[Class Diagram](Class-Diagram)**
 
 **[JSON examples](./JSON-examples)**
+
+**[Technical choices](./Technical-Choices)**
