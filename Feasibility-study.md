@@ -6,7 +6,7 @@ Prototype screen :
 ![Prototype screen](./documents/prototype.png)
 
 ## Negative
-Input :    
+Widget :    
 - The library dosen't contain basic elements such as drop down lists, buttons and other.  
 - So we need to create all manually and it may take time.
 
