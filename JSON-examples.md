@@ -2,6 +2,10 @@ When the user create a new level with level editor application, a JSON is saved 
 The file is loaded on the game application.
 Each elements have id and type. the type is the class of the object and the id is not required, because it's defined by  the user for specific objectives.
 
+objectives:
+    - have_item : user has to have items
+    - on_item : user has to go on specific item
+    - location : user has to go a specific position
 ```jsonc
 // level Structure
 {
@@ -47,8 +51,8 @@ Each elements have id and type. the type is the class of the object and the id i
                 "name": "chop the first tree with an illogical item",
                 "required": false,
                 "data":{
-                    "with_item_id": "apple01",
-                    "on_object_id": "tree01"                    
+                    "with_item_type": "apple",
+                    "on_object_type": "tree",                  
                 }
             }
         ],
@@ -81,10 +85,6 @@ Each elements have id and type. the type is the class of the object and the id i
                     "position": {
                         "x": 85,
                         "y": 60
-                    },
-                    "size": {
-                        "width": 50,
-                        "height": 100
                     },
                     "data": {
                         "texture": "basic_tree",
