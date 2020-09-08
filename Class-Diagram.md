@@ -1,0 +1,1 @@
+![class diagram](./documents/ClassDiagram.png)
