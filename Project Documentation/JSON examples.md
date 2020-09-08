@@ -1,5 +1,7 @@
 When user create a new level with level editor application, a JSON is saved on maps dir.
 The file is loaded on the game application.
+Each elements have id and type. the type is the class of the object and the id is not required, because it's defined by  the user for specific objectives.
+
 ```jsonc
 // level Structure
 {
@@ -52,8 +54,8 @@ The file is loaded on the game application.
         ],
         "maps": [{
             "name": "Example_plain",
-            "player": {
-                "spawn": {
+            "player_spawn": {
+                "position": {
                     "x": 200,
                     "y": 200
                 },
