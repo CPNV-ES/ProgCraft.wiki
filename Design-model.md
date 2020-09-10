@@ -1,5 +1,5 @@
 # Model
-![ProgCraft](./documents/ProgCraft.png)
+![ProgCraft](./images/ProgCraft.png)
 - Play button
 - Pause button
 - Restart button

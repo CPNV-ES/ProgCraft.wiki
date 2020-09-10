@@ -3,7 +3,7 @@
 [Specifications](Specifications)
 
 Prototype screen :  
-![Prototype screen](./documents/prototype.png)
+![Prototype screen](./images/prototype.png)
 
 ## Negative
 Widget :  `medium impact`
