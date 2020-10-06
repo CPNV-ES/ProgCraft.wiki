@@ -9,3 +9,6 @@ Welcome to the ProgCraft wiki!
 ## Conception
 - **[JSON examples](./JSON-examples)**
 - **[Technical choices](./Technical-Choices)**
+
+## How to use
+- **[UIElements](./UIElements-and-interface-building)**
