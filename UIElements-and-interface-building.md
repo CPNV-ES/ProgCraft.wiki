@@ -25,7 +25,7 @@ For this section, we will create a simple element containing a button that incre
             end
         end
     ```
-    As you see, to add a sub element you simply instanciate another uielement inside of the @sub_elements Hash.
+    As you see, to add a sub element you simply instanciate another UIElement inside of the @sub_elements Hash.
 
     All UIElements take @root as the first parameter (reference to the game window)
 
@@ -80,5 +80,5 @@ For this section, we will create a simple element containing a button that incre
     ```
 
 
-# How they work (technical)
+# How do they work (technical)
 they don't
