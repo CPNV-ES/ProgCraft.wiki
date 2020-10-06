@@ -11,4 +11,5 @@ Welcome to the ProgCraft wiki!
 - **[Technical choices](./Technical-Choices)**
 
 ## How to use
+- **[Create executable application](./Create-executable)**
 - **[UIElements](./UIElements-and-interface-building)**
